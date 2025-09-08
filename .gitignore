@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+output.md
+
+# --- Environments ---
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Data / Cache ---
+data/chroma/
+*.db
+*.sqlite
+*.log
+*.tmp
+
+# --- Distribution / Packaging ---
+build/
+dist/
+*.tar.gz
+*.whl
